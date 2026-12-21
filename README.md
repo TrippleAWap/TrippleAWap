@@ -4,7 +4,7 @@
 
 
   <p align="center">
-    <a href="https://discord.com/users/753737218677276813"><img src="https://api.semetary.xyz/753737218677276813?transparency=100" alt="Discord Presence" /></a>
+    <a href="https://discord.com/users/1577415045720187007"><img src="https://api.semetary.xyz/1577415045720187007?transparency=100" alt="Discord Presence" /></a>
   </p>
 
 ---
